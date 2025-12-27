@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check whether an element exists in an array.</title>
+</head>
+<body>
+    <input type="number" name="" id="arr">
+    <button type="button" onclick="Search()">Search</button>
+    <textarea name="" id="result"></textarea>
+</body>
+<script>
+    function Search(){
+    let num = Number(document.getElementById("arr").value);
+    let array = [11,22,33,44,55]
+    let exists =array.includes(num);
+    console.log(exists)
+    document.getElementById("result").value=exists?"found ":"not found";
+}
+
+</script>
+</html>
